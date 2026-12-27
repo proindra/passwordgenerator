@@ -10,6 +10,10 @@ A responsive password generator built with React, Vite, and Tailwind CSS.
 - Copy the generated password to the clipboard
 - Responsive, simple interface
 
+## Preview
+
+![Password generator interface](public/password-generator.png)
+
 ## Tech Stack
 
 - React
